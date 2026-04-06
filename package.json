@@ -1,0 +1,21 @@
+{
+  "name": "api_bands",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch app.js",
+    "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "fastify": "^5.8.4",
+    "graphql": "^16.13.2",
+    "mercurius": "^16.8.0",
+    "pg": "^8.20.0"
+  }
+}
